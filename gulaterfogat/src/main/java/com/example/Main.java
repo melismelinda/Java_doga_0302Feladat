@@ -4,7 +4,7 @@
 * Copyright: 2026, Melis Melinda
 * Group: Szoft II E
 * Date: 2026-11-29
-* Github: https://github.com/melismelinda/Java_doga_0302Feladat.git
+* Github: https://github.com/melismelinda/
 * Licenc: MIT
 */
 
