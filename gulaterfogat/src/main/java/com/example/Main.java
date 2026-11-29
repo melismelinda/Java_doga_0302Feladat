@@ -28,6 +28,13 @@ public class Main {
         System.out.println("Négyzet oldala: ");
         String oldalStr = scanner.nextLine();
         double oldal = Double.parseDouble(oldalStr);
+
+        scanner.close ();
+
+        double terfogat = (Math.pow(oldal, 2) * magassag) / 3.0;
+
+
+        System.out.println("Térfogat: " + terfogat);
     }
 
 
