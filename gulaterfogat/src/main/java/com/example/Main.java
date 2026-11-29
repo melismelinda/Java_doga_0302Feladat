@@ -21,11 +21,11 @@ public class Main {
 
         Scanner scanner = new Scanner(System.in);
 
-        System.out.println("Magasság: ");
+        System.out.print("Magasság: ");
         String magassagStr = scanner.nextLine();
         double magassag = Double.parseDouble(magassagStr);
 
-        System.out.println("Négyzet oldala: ");
+        System.out.print("Négyzet oldala: ");
         String oldalStr = scanner.nextLine();
         double oldal = Double.parseDouble(oldalStr);
 
